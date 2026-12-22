@@ -1,0 +1,20 @@
+[package]
+name = "configer-rc"
+version = "0.1.0"
+edition = "2024"
+description = "Layered application configuration from JSON, YAML and .env files with process environment overrides, rule-based validation and masked output for logs"
+readme = "README.md"
+license = "MIT"
+keywords = ["config", "configuration", "env", "yaml", "validation"]
+categories = ["config"]
+exclude = [".idea/"]
+
+[dependencies]
+serde-saphyr = { version = "3.1.0", default-features = false, features = ["deserialize"] }
+serde_json = "1.0.157"
+thiserror = "2.0.21"
+url = "2.5.9"
+validator = "0.21.0"
+
+[dev-dependencies]
+tempfile = "3.27.0"
